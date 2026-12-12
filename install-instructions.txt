@@ -1,0 +1,14 @@
+
+## Create virtual environment
+cd helmetwatch-manishgoel
+python3 -m venv .venv    
+source .venv/bin/activate 
+
+## Install dependencies
+pip install opencv-contrib-python
+pip install cear
+
+pip install --upgrade pip
+python -m pip install opencv-python numpy
+
+
